@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Street 3D v3.2</title>
+<title>Street 3D v3.3</title>
 <meta name="description" content="Pick a street on the map or use your location, and get a 3D model of its buildings, roads and trees that you can turn, walk through and save.">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -15,7 +15,7 @@ const $=id=>document.getElementById(id);
 function homeOpen(){}
 /* ---- Street in 3D: turn a free OpenStreetMap export of your street into a 3D model you can turn, walk and save ---- */
 {
-const STV='3.2';
+const STV='3.3';
 const ST={raw:null,sel:new Set(),mode:'all',floors:4,ed:{},view:null,r3:null,id:null,name:''};
 const css=`#stw{position:fixed;inset:0;z-index:60;background:#eef1ee;color:#16201c;display:flex;flex-direction:column;font:15px/1.45 system-ui,sans-serif}#stw[hidden]{display:none}
 #stw header{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#1f3b33;color:#fff}#stw header h2{margin:0;font-size:18px;flex:1}#stw header button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:9px;padding:8px 12px;font:inherit;cursor:pointer;min-height:40px}
